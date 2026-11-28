@@ -1,0 +1,12 @@
+# Game data never goes in this repository: bring your own files.
+*.wad
+*.WAD
+*.rom
+*.ROM
+*.bin
+*.cue
+*.iso
+*.LCD
+*.ppm
+__pycache__/
+out/

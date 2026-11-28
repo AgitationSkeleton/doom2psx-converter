@@ -1,0 +1,16 @@
+{
+ "maps": [
+  {"id": "doom_e1m1", "title": "Doom E1M1", "iwad": "DOOM.WAD", "pc": "E1M1", "psx": 1},
+  {"id": "doom_e1m4", "title": "Doom E1M4", "iwad": "DOOM.WAD", "pc": "E1M4", "psx": 4},
+  {"id": "doom_e1m7", "title": "Doom E1M7", "iwad": "DOOM.WAD", "pc": "E1M7", "psx": 7},
+  {"id": "doom_e2m2", "title": "Doom E2M2", "iwad": "DOOM.WAD", "pc": "E2M2", "psx": 10},
+  {"id": "doom_e3m5", "title": "Doom E3M5", "iwad": "DOOM.WAD", "pc": "E3M5", "psx": 20},
+  {"id": "doom_e4m1", "title": "Doom E4M1", "iwad": "DOOM.WAD", "pc": "E4M1", "psx": 24},
+  {"id": "doom2_map01", "title": "Doom II MAP01", "iwad": "DOOM2.WAD", "pc": "MAP01", "psx": 31},
+  {"id": "doom2_map04", "title": "Doom II MAP04", "iwad": "DOOM2.WAD", "pc": "MAP04", "psx": 34},
+  {"id": "doom2_map07", "title": "Doom II MAP07", "iwad": "DOOM2.WAD", "pc": "MAP07", "psx": 37},
+  {"id": "doom2_map11", "title": "Doom II MAP11", "iwad": "DOOM2.WAD", "pc": "MAP11", "psx": 41},
+  {"id": "doom2_map18", "title": "Doom II MAP18", "iwad": "DOOM2.WAD", "pc": "MAP18", "psx": 46},
+  {"id": "doom2_map21", "title": "Doom II MAP21", "iwad": "DOOM2.WAD", "pc": "MAP21", "psx": 48}
+ ]
+}

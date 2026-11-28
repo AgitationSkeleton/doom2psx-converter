@@ -1,0 +1,2963 @@
+{
+ "_comment": "PC texture / flat name -> PSX Doom name. Picked from how often each PC name became each PSX name on sidedefs/sectors that PSX Doom and PSX Final Doom kept unchanged from the PC maps (research/measure.py), restricted to names in PSX Doom's PSXDOOM.WAD. 'families' are the fallback for unknown names with the same prefix. Names only.",
+ "walls": {
+  "A-ASKIN5": {
+   "psx": "SKIN01",
+   "votes": 24,
+   "of": 24
+  },
+  "A-BRBRK": {
+   "psx": "ROCK08",
+   "votes": 25,
+   "of": 26
+  },
+  "A-BROCK2": {
+   "psx": "WALL15",
+   "votes": 8,
+   "of": 244
+  },
+  "A-CAMO1": {
+   "psx": "MARBLE05",
+   "votes": 2,
+   "of": 128
+  },
+  "A-MOSBRI": {
+   "psx": "BRICK12",
+   "votes": 5,
+   "of": 5
+  },
+  "A-MOULD": {
+   "psx": "BRICK08",
+   "votes": 22,
+   "of": 22
+  },
+  "AASTINKY": {
+   "psx": "64DOOR07",
+   "votes": 1,
+   "of": 1
+  },
+  "ASHWALL2": {
+   "psx": "ROCK14",
+   "votes": 116,
+   "of": 153
+  },
+  "ASHWALL3": {
+   "psx": "ROCK15",
+   "votes": 346,
+   "of": 606
+  },
+  "ASHWALL4": {
+   "psx": "ROCK15",
+   "votes": 88,
+   "of": 165
+  },
+  "ASHWALL6": {
+   "psx": "ROCK22",
+   "votes": 21,
+   "of": 46
+  },
+  "ASHWALL7": {
+   "psx": "ROCK19",
+   "votes": 90,
+   "of": 167
+  },
+  "BFALL1": {
+   "psx": "BFALL1",
+   "votes": 63,
+   "of": 63
+  },
+  "BIGBRIK1": {
+   "psx": "BRICK02",
+   "votes": 918,
+   "of": 1149
+  },
+  "BIGBRIK2": {
+   "psx": "BRICK06",
+   "votes": 479,
+   "of": 622
+  },
+  "BIGBRIK3": {
+   "psx": "BRICK02",
+   "votes": 73,
+   "of": 73
+  },
+  "BIGDOOR1": {
+   "psx": "DOOR04",
+   "votes": 36,
+   "of": 83
+  },
+  "BIGDOOR2": {
+   "psx": "DOOR03",
+   "votes": 88,
+   "of": 110
+  },
+  "BIGDOOR3": {
+   "psx": "DOOR04",
+   "votes": 36,
+   "of": 59
+  },
+  "BIGDOOR4": {
+   "psx": "DOOR04",
+   "votes": 42,
+   "of": 76
+  },
+  "BIGDOOR5": {
+   "psx": "64DOOR01",
+   "votes": 31,
+   "of": 42
+  },
+  "BIGDOOR6": {
+   "psx": "64DOOR07",
+   "votes": 19,
+   "of": 52
+  },
+  "BIGDOOR7": {
+   "psx": "64DOOR07",
+   "votes": 20,
+   "of": 46
+  },
+  "BLAKWAL1": {
+   "psx": "WALL21",
+   "votes": 44,
+   "of": 92
+  },
+  "BLAKWAL2": {
+   "psx": "WALL18",
+   "votes": 19,
+   "of": 27
+  },
+  "BRICK1": {
+   "psx": "BRICK04",
+   "votes": 411,
+   "of": 558
+  },
+  "BRICK10": {
+   "psx": "BRICK12",
+   "votes": 70,
+   "of": 82
+  },
+  "BRICK11": {
+   "psx": "BRICK13",
+   "votes": 51,
+   "of": 51
+  },
+  "BRICK12": {
+   "psx": "BRICK10",
+   "votes": 22,
+   "of": 22
+  },
+  "BRICK2": {
+   "psx": "BRICK10",
+   "votes": 100,
+   "of": 282
+  },
+  "BRICK3": {
+   "psx": "PLAST01",
+   "votes": 3,
+   "of": 5
+  },
+  "BRICK4": {
+   "psx": "PLAST02",
+   "votes": 68,
+   "of": 132
+  },
+  "BRICK5": {
+   "psx": "BRICK15",
+   "votes": 120,
+   "of": 239
+  },
+  "BRICK6": {
+   "psx": "BRICK09",
+   "votes": 387,
+   "of": 511
+  },
+  "BRICK7": {
+   "psx": "BRICK08",
+   "votes": 321,
+   "of": 640
+  },
+  "BRICK8": {
+   "psx": "ROCK12",
+   "votes": 31,
+   "of": 86
+  },
+  "BRICK9": {
+   "psx": "BRICK08",
+   "votes": 52,
+   "of": 84
+  },
+  "BRICKLIT": {
+   "psx": "ROCK02",
+   "votes": 11,
+   "of": 14
+  },
+  "BRNPOIS": {
+   "psx": "BRONZE02",
+   "votes": 3,
+   "of": 3
+  },
+  "BRNPOIS2": {
+   "psx": "BRONZE03",
+   "votes": 2,
+   "of": 2
+  },
+  "BRNSMAL1": {
+   "psx": "BARS02",
+   "votes": 7,
+   "of": 7
+  },
+  "BRNSMAL2": {
+   "psx": "BARS02",
+   "votes": 1,
+   "of": 1
+  },
+  "BRONZE1": {
+   "psx": "BRONZE05",
+   "votes": 308,
+   "of": 332
+  },
+  "BRONZE2": {
+   "psx": "BRONZE12",
+   "votes": 35,
+   "of": 78
+  },
+  "BRONZE3": {
+   "psx": "BRONZE05",
+   "votes": 627,
+   "of": 663
+  },
+  "BRONZE4": {
+   "psx": "BRONZE07",
+   "votes": 64,
+   "of": 126
+  },
+  "BROVINE": {
+   "psx": "BRICK01",
+   "votes": 41,
+   "of": 116
+  },
+  "BROVINE2": {
+   "psx": "BRONZE02",
+   "votes": 102,
+   "of": 152
+  },
+  "BROWN1": {
+   "psx": "BRONZE01",
+   "votes": 723,
+   "of": 1107
+  },
+  "BROWN144": {
+   "psx": "ROCK03",
+   "votes": 60,
+   "of": 321
+  },
+  "BROWN96": {
+   "psx": "BRONZE12",
+   "votes": 490,
+   "of": 1166
+  },
+  "BROWNGRN": {
+   "psx": "BRONZE02",
+   "votes": 646,
+   "of": 1060
+  },
+  "BROWNHUG": {
+   "psx": "BROWN12",
+   "votes": 782,
+   "of": 871
+  },
+  "BROWNPIP": {
+   "psx": "PIPE05",
+   "votes": 74,
+   "of": 134
+  },
+  "BROWNWEL": {
+   "psx": "BRONZE02",
+   "votes": 5,
+   "of": 5
+  },
+  "BRWINDOW": {
+   "psx": "BRICK03",
+   "votes": 31,
+   "of": 46
+  },
+  "BSTONE1": {
+   "psx": "ROCK08",
+   "votes": 484,
+   "of": 559
+  },
+  "BSTONE2": {
+   "psx": "ROCK09",
+   "votes": 1796,
+   "of": 1980
+  },
+  "BSTONE3": {
+   "psx": "ROCK02",
+   "votes": 24,
+   "of": 28
+  },
+  "CARLLF1": {
+   "psx": "ROCK06",
+   "votes": 4,
+   "of": 4
+  },
+  "CARLLF2": {
+   "psx": "ROCK06",
+   "votes": 4,
+   "of": 4
+  },
+  "CARLRT1": {
+   "psx": "ROCK06",
+   "votes": 5,
+   "of": 5
+  },
+  "CARLRT2": {
+   "psx": "ROCK06",
+   "votes": 3,
+   "of": 3
+  },
+  "CAVERN1": {
+   "psx": "ROCK06",
+   "votes": 16,
+   "of": 16
+  },
+  "CAVERN4": {
+   "psx": "ROCK06",
+   "votes": 6,
+   "of": 6
+  },
+  "CAVERN6": {
+   "psx": "ROCK06",
+   "votes": 4,
+   "of": 4
+  },
+  "CAVERN7": {
+   "psx": "ROCK06",
+   "votes": 8,
+   "of": 8
+  },
+  "CEMENT1": {
+   "psx": "MARBLE03",
+   "votes": 15,
+   "of": 42
+  },
+  "CEMENT2": {
+   "psx": "METAL03",
+   "votes": 7,
+   "of": 27
+  },
+  "CEMENT3": {
+   "psx": "MARBLE03",
+   "votes": 32,
+   "of": 120
+  },
+  "CEMENT4": {
+   "psx": "BRONZE01",
+   "votes": 45,
+   "of": 55
+  },
+  "CEMENT5": {
+   "psx": "BRICK02",
+   "votes": 11,
+   "of": 40
+  },
+  "CEMENT6": {
+   "psx": "BRONZE01",
+   "votes": 16,
+   "of": 37
+  },
+  "CEMENT7": {
+   "psx": "CEMENT02",
+   "votes": 15,
+   "of": 21
+  },
+  "CEMENT8": {
+   "psx": "PLAST02",
+   "votes": 3,
+   "of": 5
+  },
+  "CEMENT9": {
+   "psx": "CEMENT02",
+   "votes": 30,
+   "of": 64
+  },
+  "CEMPOIS": {
+   "psx": "METAL01",
+   "votes": 4,
+   "of": 6
+  },
+  "COMP2": {
+   "psx": "SUPPORT2",
+   "votes": 23,
+   "of": 48
+  },
+  "COMPBLUE": {
+   "psx": "MARBLE04",
+   "votes": 11,
+   "of": 32
+  },
+  "COMPOHSO": {
+   "psx": "ROCK01",
+   "votes": 19,
+   "of": 20
+  },
+  "COMPSPAN": {
+   "psx": "COMP05",
+   "votes": 299,
+   "of": 447
+  },
+  "COMPSTA1": {
+   "psx": "COMP03",
+   "votes": 11,
+   "of": 36
+  },
+  "COMPSTA2": {
+   "psx": "COMP03",
+   "votes": 16,
+   "of": 35
+  },
+  "COMPTALL": {
+   "psx": "COMP01",
+   "votes": 211,
+   "of": 315
+  },
+  "COMPTILE": {
+   "psx": "COMP02",
+   "votes": 21,
+   "of": 47
+  },
+  "COMPUTE1": {
+   "psx": "COMP01",
+   "votes": 4,
+   "of": 6
+  },
+  "COMPUTE2": {
+   "psx": "COMP01",
+   "votes": 18,
+   "of": 30
+  },
+  "COMPUTE3": {
+   "psx": "COMP01",
+   "votes": 2,
+   "of": 2
+  },
+  "COMPWERD": {
+   "psx": "METAL01",
+   "votes": 6,
+   "of": 29
+  },
+  "CR64HBB": {
+   "psx": "CRATE02",
+   "votes": 2,
+   "of": 2
+  },
+  "CR64HBBP": {
+   "psx": "CRATE02",
+   "votes": 1,
+   "of": 1
+  },
+  "CR64HBG": {
+   "psx": "CRATE02",
+   "votes": 14,
+   "of": 14
+  },
+  "CR64HGB": {
+   "psx": "CRATE02",
+   "votes": 13,
+   "of": 13
+  },
+  "CR64LB": {
+   "psx": "CRATE02",
+   "votes": 12,
+   "of": 12
+  },
+  "CR64LG": {
+   "psx": "CRATE02",
+   "votes": 9,
+   "of": 9
+  },
+  "CR64SLGB": {
+   "psx": "CRATE02",
+   "votes": 7,
+   "of": 7
+  },
+  "CRATE1": {
+   "psx": "CRATE01",
+   "votes": 107,
+   "of": 129
+  },
+  "CRATE2": {
+   "psx": "CRATE01",
+   "votes": 30,
+   "of": 44
+  },
+  "CRATE3": {
+   "psx": "CRATE02",
+   "votes": 22,
+   "of": 22
+  },
+  "CRATELIT": {
+   "psx": "CRATE02",
+   "votes": 29,
+   "of": 29
+  },
+  "CRATINY": {
+   "psx": "CRATINY",
+   "votes": 19,
+   "of": 30
+  },
+  "CRATWIDE": {
+   "psx": "CRATE01",
+   "votes": 28,
+   "of": 28
+  },
+  "CRBLWDH6": {
+   "psx": "CRATE02",
+   "votes": 1,
+   "of": 1
+  },
+  "CRLWDH6": {
+   "psx": "CRATE02",
+   "votes": 1,
+   "of": 1
+  },
+  "CRLWDH6B": {
+   "psx": "CRATE02",
+   "votes": 1,
+   "of": 1
+  },
+  "CRLWDL12": {
+   "psx": "CRATE02",
+   "votes": 4,
+   "of": 4
+  },
+  "CRLWDL6": {
+   "psx": "CRATE02",
+   "votes": 2,
+   "of": 2
+  },
+  "CRLWDL6B": {
+   "psx": "CRATE02",
+   "votes": 1,
+   "of": 1
+  },
+  "CRLWDL6E": {
+   "psx": "CRATE02",
+   "votes": 6,
+   "of": 6
+  },
+  "CRLWDVS": {
+   "psx": "CRATE02",
+   "votes": 1,
+   "of": 1
+  },
+  "DOOR1": {
+   "psx": "DOOR01",
+   "votes": 53,
+   "of": 78
+  },
+  "DOOR3": {
+   "psx": "DOOR01",
+   "votes": 8,
+   "of": 28
+  },
+  "DOORBLU": {
+   "psx": "LOCKBLU1",
+   "votes": 75,
+   "of": 104
+  },
+  "DOORBLU2": {
+   "psx": "LOCKBLU2",
+   "votes": 54,
+   "of": 70
+  },
+  "DOORHI": {
+   "psx": "64DOOR04",
+   "votes": 2,
+   "of": 4
+  },
+  "DOORRED": {
+   "psx": "LOCKRED1",
+   "votes": 118,
+   "of": 120
+  },
+  "DOORRED2": {
+   "psx": "LOCKRED2",
+   "votes": 97,
+   "of": 117
+  },
+  "DOORSTOP": {
+   "psx": "STEEL07",
+   "votes": 179,
+   "of": 711
+  },
+  "DOORTRAK": {
+   "psx": "DOORTRAK",
+   "votes": 1193,
+   "of": 1354
+  },
+  "DOORYEL": {
+   "psx": "LOCKYEL1",
+   "votes": 111,
+   "of": 122
+  },
+  "DOORYEL2": {
+   "psx": "LOCKYEL2",
+   "votes": 46,
+   "of": 51
+  },
+  "EXITDOOR": {
+   "psx": "EXIT",
+   "votes": 60,
+   "of": 123
+  },
+  "EXITSIGN": {
+   "psx": "EXIT",
+   "votes": 163,
+   "of": 173
+  },
+  "EXITSTON": {
+   "psx": "BRICK02",
+   "votes": 2,
+   "of": 3
+  },
+  "FIREBLU1": {
+   "psx": "ENERGY01",
+   "votes": 32,
+   "of": 32
+  },
+  "FIREBLU2": {
+   "psx": "BRICK01",
+   "votes": 46,
+   "of": 88
+  },
+  "FIRELAV2": {
+   "psx": "FIRE01",
+   "votes": 6,
+   "of": 12
+  },
+  "FIRELAV3": {
+   "psx": "MARBLE05",
+   "votes": 16,
+   "of": 16
+  },
+  "FIRELAVA": {
+   "psx": "METAL01",
+   "votes": 5,
+   "of": 6
+  },
+  "FIREMAG3": {
+   "psx": "FLAME01",
+   "votes": 25,
+   "of": 28
+  },
+  "FIREWALL": {
+   "psx": "REDBR01",
+   "votes": 6,
+   "of": 10
+  },
+  "GRAY1": {
+   "psx": "ROCK04",
+   "votes": 41,
+   "of": 141
+  },
+  "GRAY2": {
+   "psx": "GREY01",
+   "votes": 5,
+   "of": 8
+  },
+  "GRAY4": {
+   "psx": "BRONZE05",
+   "votes": 41,
+   "of": 142
+  },
+  "GRAY5": {
+   "psx": "GREY01",
+   "votes": 83,
+   "of": 154
+  },
+  "GRAY7": {
+   "psx": "GREY19",
+   "votes": 48,
+   "of": 126
+  },
+  "GRAYBIG": {
+   "psx": "GREY19",
+   "votes": 53,
+   "of": 75
+  },
+  "GRAYPOIS": {
+   "psx": "METAL01",
+   "votes": 2,
+   "of": 4
+  },
+  "GRAYTALL": {
+   "psx": "METAL01",
+   "votes": 8,
+   "of": 28
+  },
+  "GRAYVINE": {
+   "psx": "REDBR01",
+   "votes": 82,
+   "of": 182
+  },
+  "GSTFONT1": {
+   "psx": "MARBLE04",
+   "votes": 6,
+   "of": 12
+  },
+  "GSTFONT2": {
+   "psx": "MARBLE04",
+   "votes": 8,
+   "of": 10
+  },
+  "GSTFONT3": {
+   "psx": "MARBLE04",
+   "votes": 21,
+   "of": 32
+  },
+  "GSTGARG": {
+   "psx": "MARBLE04",
+   "votes": 5,
+   "of": 12
+  },
+  "GSTLION": {
+   "psx": "MARBLE04",
+   "votes": 9,
+   "of": 17
+  },
+  "GSTONE1": {
+   "psx": "MARBLE04",
+   "votes": 1656,
+   "of": 1817
+  },
+  "GSTONE2": {
+   "psx": "MARBLE04",
+   "votes": 236,
+   "of": 253
+  },
+  "GSTSATYR": {
+   "psx": "MARBLE01",
+   "votes": 5,
+   "of": 9
+  },
+  "GSTVINE1": {
+   "psx": "MARBLE04",
+   "votes": 29,
+   "of": 30
+  },
+  "GSTVINE2": {
+   "psx": "MARBLE04",
+   "votes": 22,
+   "of": 22
+  },
+  "ICKDOOR1": {
+   "psx": "64DOOR07",
+   "votes": 6,
+   "of": 9
+  },
+  "ICKWALL1": {
+   "psx": "GREY01",
+   "votes": 28,
+   "of": 123
+  },
+  "ICKWALL2": {
+   "psx": "BRONZE01",
+   "votes": 21,
+   "of": 61
+  },
+  "ICKWALL3": {
+   "psx": "STONE02",
+   "votes": 32,
+   "of": 74
+  },
+  "ICKWALL4": {
+   "psx": "SW2METAL",
+   "votes": 1,
+   "of": 4
+  },
+  "ICKWALL5": {
+   "psx": "METAL03",
+   "votes": 4,
+   "of": 9
+  },
+  "ICKWALL7": {
+   "psx": "MARBLE04",
+   "votes": 9,
+   "of": 23
+  },
+  "LITE2": {
+   "psx": "BRICK02",
+   "votes": 2,
+   "of": 4
+  },
+  "LITE3": {
+   "psx": "LITE01",
+   "votes": 140,
+   "of": 165
+  },
+  "LITE4": {
+   "psx": "LITE01",
+   "votes": 33,
+   "of": 48
+  },
+  "LITE5": {
+   "psx": "LITE01",
+   "votes": 280,
+   "of": 321
+  },
+  "LITE96": {
+   "psx": "LITE01",
+   "votes": 5,
+   "of": 5
+  },
+  "LITEBLU1": {
+   "psx": "GREY06",
+   "votes": 4,
+   "of": 26
+  },
+  "LITEBLU2": {
+   "psx": "LITE01",
+   "votes": 4,
+   "of": 4
+  },
+  "LITEBLU3": {
+   "psx": "LITE01",
+   "votes": 18,
+   "of": 20
+  },
+  "LITEBLU4": {
+   "psx": "STEEL05",
+   "votes": 16,
+   "of": 57
+  },
+  "MARBFAC2": {
+   "psx": "MARBLE08",
+   "votes": 27,
+   "of": 63
+  },
+  "MARBFAC3": {
+   "psx": "FACE02",
+   "votes": 36,
+   "of": 69
+  },
+  "MARBFAC4": {
+   "psx": "MARBLE08",
+   "votes": 21,
+   "of": 37
+  },
+  "MARBFACE": {
+   "psx": "FACE01",
+   "votes": 42,
+   "of": 72
+  },
+  "MARBGRAY": {
+   "psx": "MARBLE03",
+   "votes": 1027,
+   "of": 1063
+  },
+  "MARBLE1": {
+   "psx": "MARBLE05",
+   "votes": 476,
+   "of": 683
+  },
+  "MARBLE2": {
+   "psx": "MARBLE06",
+   "votes": 151,
+   "of": 186
+  },
+  "MARBLE3": {
+   "psx": "MARBLE04",
+   "votes": 54,
+   "of": 133
+  },
+  "MARBLOD1": {
+   "psx": "MARBLE05",
+   "votes": 16,
+   "of": 30
+  },
+  "METAL": {
+   "psx": "METAL01",
+   "votes": 1909,
+   "of": 2679
+  },
+  "METAL-BD": {
+   "psx": "METAL01",
+   "votes": 2,
+   "of": 2
+  },
+  "METAL-RM": {
+   "psx": "METAL01",
+   "votes": 1,
+   "of": 1
+  },
+  "METAL1": {
+   "psx": "MARBLE04",
+   "votes": 95,
+   "of": 391
+  },
+  "METAL2": {
+   "psx": "METAL03",
+   "votes": 2592,
+   "of": 2778
+  },
+  "METAL2BD": {
+   "psx": "METAL03",
+   "votes": 1,
+   "of": 1
+  },
+  "METAL3": {
+   "psx": "METAL03",
+   "votes": 143,
+   "of": 207
+  },
+  "METAL4": {
+   "psx": "METAL03",
+   "votes": 196,
+   "of": 413
+  },
+  "METAL5": {
+   "psx": "METAL03",
+   "votes": 174,
+   "of": 267
+  },
+  "METAL6": {
+   "psx": "METAL04",
+   "votes": 65,
+   "of": 91
+  },
+  "METAL7": {
+   "psx": "METAL04",
+   "votes": 200,
+   "of": 269
+  },
+  "MIDBARS1": {
+   "psx": "BARS02",
+   "votes": 20,
+   "of": 30
+  },
+  "MIDBARS3": {
+   "psx": "BARS03",
+   "votes": 16,
+   "of": 56
+  },
+  "MIDBRN1": {
+   "psx": "BARS01",
+   "votes": 12,
+   "of": 13
+  },
+  "MIDGRATE": {
+   "psx": "BARS02",
+   "votes": 190,
+   "of": 194
+  },
+  "MODWALL1": {
+   "psx": "WALL16",
+   "votes": 92,
+   "of": 181
+  },
+  "MODWALL2": {
+   "psx": "WALL17",
+   "votes": 14,
+   "of": 27
+  },
+  "MODWALL3": {
+   "psx": "WALL18",
+   "votes": 46,
+   "of": 68
+  },
+  "MODWALL4": {
+   "psx": "WALL21",
+   "votes": 8,
+   "of": 12
+  },
+  "NUKE24": {
+   "psx": "NUKE24",
+   "votes": 36,
+   "of": 91
+  },
+  "NUKEDGE1": {
+   "psx": "ROCK12",
+   "votes": 14,
+   "of": 62
+  },
+  "NUKEPOIS": {
+   "psx": "METAL02",
+   "votes": 16,
+   "of": 30
+  },
+  "NUKESLAD": {
+   "psx": "BROWN01",
+   "votes": 13,
+   "of": 33
+  },
+  "PANBLACK": {
+   "psx": "WALL05",
+   "votes": 11,
+   "of": 13
+  },
+  "PANBLUE": {
+   "psx": "WALL06",
+   "votes": 4,
+   "of": 9
+  },
+  "PANBOOK": {
+   "psx": "BOOKS01",
+   "votes": 60,
+   "of": 65
+  },
+  "PANBORD1": {
+   "psx": "WALL15",
+   "votes": 14,
+   "of": 34
+  },
+  "PANBORD2": {
+   "psx": "WALL15",
+   "votes": 12,
+   "of": 126
+  },
+  "PANCASE1": {
+   "psx": "WALL15",
+   "votes": 16,
+   "of": 42
+  },
+  "PANCASE2": {
+   "psx": "WALL15",
+   "votes": 290,
+   "of": 326
+  },
+  "PANEL1": {
+   "psx": "WALL04",
+   "votes": 52,
+   "of": 64
+  },
+  "PANEL2": {
+   "psx": "WALL02",
+   "votes": 59,
+   "of": 71
+  },
+  "PANEL3": {
+   "psx": "WALL02",
+   "votes": 7,
+   "of": 8
+  },
+  "PANEL4": {
+   "psx": "WALL15",
+   "votes": 44,
+   "of": 82
+  },
+  "PANEL5": {
+   "psx": "WALL04",
+   "votes": 4,
+   "of": 5
+  },
+  "PANEL6": {
+   "psx": "WALL11",
+   "votes": 50,
+   "of": 88
+  },
+  "PANEL7": {
+   "psx": "WALL11",
+   "votes": 10,
+   "of": 12
+  },
+  "PANEL8": {
+   "psx": "WALL11",
+   "votes": 7,
+   "of": 14
+  },
+  "PANEL9": {
+   "psx": "WALL15",
+   "votes": 9,
+   "of": 17
+  },
+  "PANRED": {
+   "psx": "WALL06",
+   "votes": 6,
+   "of": 7
+  },
+  "PIPE1": {
+   "psx": "PIPE05",
+   "votes": 47,
+   "of": 101
+  },
+  "PIPE2": {
+   "psx": "PIPE05",
+   "votes": 57,
+   "of": 142
+  },
+  "PIPE4": {
+   "psx": "MARBLE04",
+   "votes": 34,
+   "of": 89
+  },
+  "PIPE6": {
+   "psx": "PIPE01",
+   "votes": 28,
+   "of": 66
+  },
+  "PIPES": {
+   "psx": "PIPE04",
+   "votes": 28,
+   "of": 49
+  },
+  "PIPEWAL1": {
+   "psx": "PIPE02",
+   "votes": 36,
+   "of": 43
+  },
+  "PIPEWAL2": {
+   "psx": "PIPE04",
+   "votes": 223,
+   "of": 235
+  },
+  "PLANET1": {
+   "psx": "BROWN01",
+   "votes": 8,
+   "of": 8
+  },
+  "PLAT1": {
+   "psx": "SUPPORT1",
+   "votes": 20,
+   "of": 36
+  },
+  "REDWALL": {
+   "psx": "MARBLE04",
+   "votes": 36,
+   "of": 71
+  },
+  "REDWALL1": {
+   "psx": "REDBR01",
+   "votes": 82,
+   "of": 105
+  },
+  "ROCK1": {
+   "psx": "ROCK20",
+   "votes": 102,
+   "of": 147
+  },
+  "ROCK2": {
+   "psx": "ROCK01",
+   "votes": 47,
+   "of": 87
+  },
+  "ROCK3": {
+   "psx": "ROCK20",
+   "votes": 160,
+   "of": 215
+  },
+  "ROCK4": {
+   "psx": "ROCK03",
+   "votes": 276,
+   "of": 280
+  },
+  "ROCK5": {
+   "psx": "ROCK03",
+   "votes": 381,
+   "of": 531
+  },
+  "ROCKRED1": {
+   "psx": "REDROK01",
+   "votes": 532,
+   "of": 563
+  },
+  "ROCKRED3": {
+   "psx": "BRICK01",
+   "votes": 18,
+   "of": 55
+  },
+  "SFALL1": {
+   "psx": "SFALL1",
+   "votes": 4,
+   "of": 4
+  },
+  "SFALL2": {
+   "psx": "SFALL1",
+   "votes": 1,
+   "of": 1
+  },
+  "SHAWN1": {
+   "psx": "WINDOW01",
+   "votes": 5,
+   "of": 13
+  },
+  "SHAWN2": {
+   "psx": "STEEL02",
+   "votes": 112,
+   "of": 299
+  },
+  "SHAWN3": {
+   "psx": "STEEL01",
+   "votes": 93,
+   "of": 93
+  },
+  "SILVER1": {
+   "psx": "STEEL02",
+   "votes": 87,
+   "of": 112
+  },
+  "SILVER2": {
+   "psx": "STEEL05",
+   "votes": 14,
+   "of": 19
+  },
+  "SILVER3": {
+   "psx": "COMP09",
+   "votes": 10,
+   "of": 18
+  },
+  "SKIN2": {
+   "psx": "WALL15",
+   "votes": 22,
+   "of": 34
+  },
+  "SKINBORD": {
+   "psx": "BRICK02",
+   "votes": 2,
+   "of": 2
+  },
+  "SKINCUT": {
+   "psx": "SKIN01",
+   "votes": 31,
+   "of": 31
+  },
+  "SKINEDGE": {
+   "psx": "BRICK02",
+   "votes": 2,
+   "of": 2
+  },
+  "SKINFACE": {
+   "psx": "SKIN09",
+   "votes": 8,
+   "of": 15
+  },
+  "SKINLOW": {
+   "psx": "SKIN01",
+   "votes": 13,
+   "of": 13
+  },
+  "SKINMET1": {
+   "psx": "SKIN01",
+   "votes": 49,
+   "of": 49
+  },
+  "SKINMET2": {
+   "psx": "SKIN01",
+   "votes": 28,
+   "of": 28
+  },
+  "SKINSYMB": {
+   "psx": "SKIN02",
+   "votes": 2,
+   "of": 2
+  },
+  "SKINTEK2": {
+   "psx": "METAL03",
+   "votes": 2,
+   "of": 2
+  },
+  "SKSNAKE1": {
+   "psx": "SKIN05",
+   "votes": 2,
+   "of": 2
+  },
+  "SKSNAKE2": {
+   "psx": "SKIN05",
+   "votes": 4,
+   "of": 7
+  },
+  "SKSPINE1": {
+   "psx": "REDBR01",
+   "votes": 1,
+   "of": 1
+  },
+  "SKULWAL3": {
+   "psx": "MARBLE04",
+   "votes": 5,
+   "of": 10
+  },
+  "SKULWALL": {
+   "psx": "METAL01",
+   "votes": 1,
+   "of": 1
+  },
+  "SLADPOIS": {
+   "psx": "BRONZE03",
+   "votes": 3,
+   "of": 6
+  },
+  "SLADRIP2": {
+   "psx": "BRONZE01",
+   "votes": 3,
+   "of": 3
+  },
+  "SLADSKUL": {
+   "psx": "BRONZE04",
+   "votes": 44,
+   "of": 69
+  },
+  "SLADWALL": {
+   "psx": "BRONZE01",
+   "votes": 184,
+   "of": 688
+  },
+  "SPACEW2": {
+   "psx": "COMP08",
+   "votes": 6,
+   "of": 6
+  },
+  "SPACEW3": {
+   "psx": "COMP03",
+   "votes": 25,
+   "of": 39
+  },
+  "SPCDOOR1": {
+   "psx": "64DOOR08",
+   "votes": 4,
+   "of": 17
+  },
+  "SPCDOOR2": {
+   "psx": "64DOOR04",
+   "votes": 16,
+   "of": 21
+  },
+  "SPCDOOR3": {
+   "psx": "64DOOR05",
+   "votes": 60,
+   "of": 68
+  },
+  "SPCDOOR4": {
+   "psx": "64DOOR05",
+   "votes": 8,
+   "of": 17
+  },
+  "SP_DUDE4": {
+   "psx": "MARBLE04",
+   "votes": 1,
+   "of": 1
+  },
+  "SP_DUDE5": {
+   "psx": "MARBLE04",
+   "votes": 1,
+   "of": 1
+  },
+  "SP_DUDE6": {
+   "psx": "GORE07",
+   "votes": 4,
+   "of": 4
+  },
+  "SP_FACE1": {
+   "psx": "SKIN01",
+   "votes": 18,
+   "of": 20
+  },
+  "SP_FACE2": {
+   "psx": "ROCK16",
+   "votes": 6,
+   "of": 12
+  },
+  "SP_HOT1": {
+   "psx": "REDBR01",
+   "votes": 407,
+   "of": 560
+  },
+  "SP_ROCK1": {
+   "psx": "ROCKS",
+   "votes": 312,
+   "of": 444
+  },
+  "SP_ROCK2": {
+   "psx": "MARBLE03",
+   "votes": 8,
+   "of": 9
+  },
+  "STARBR2": {
+   "psx": "BROWN10",
+   "votes": 33,
+   "of": 54
+  },
+  "STARG1": {
+   "psx": "BRICK02",
+   "votes": 30,
+   "of": 94
+  },
+  "STARG2": {
+   "psx": "METAL03",
+   "votes": 24,
+   "of": 45
+  },
+  "STARG3": {
+   "psx": "GREY02",
+   "votes": 163,
+   "of": 364
+  },
+  "STARGR1": {
+   "psx": "GREY02",
+   "votes": 52,
+   "of": 145
+  },
+  "STARGR2": {
+   "psx": "BRONZE01",
+   "votes": 16,
+   "of": 46
+  },
+  "STARTAN1": {
+   "psx": "METAL03",
+   "votes": 69,
+   "of": 87
+  },
+  "STARTAN2": {
+   "psx": "GREY02",
+   "votes": 133,
+   "of": 237
+  },
+  "STARTAN3": {
+   "psx": "GREY02",
+   "votes": 195,
+   "of": 353
+  },
+  "STEP1": {
+   "psx": "STEP6",
+   "votes": 40,
+   "of": 109
+  },
+  "STEP2": {
+   "psx": "STEP6",
+   "votes": 152,
+   "of": 367
+  },
+  "STEP3": {
+   "psx": "SUPPORT2",
+   "votes": 69,
+   "of": 97
+  },
+  "STEP4": {
+   "psx": "SUPPORT2",
+   "votes": 90,
+   "of": 166
+  },
+  "STEP5": {
+   "psx": "SUPPORT2",
+   "votes": 82,
+   "of": 254
+  },
+  "STEP6": {
+   "psx": "SUPPORT1",
+   "votes": 135,
+   "of": 494
+  },
+  "STEPLAD1": {
+   "psx": "SUPPORT2",
+   "votes": 40,
+   "of": 82
+  },
+  "STEPTOP": {
+   "psx": "METAL01",
+   "votes": 12,
+   "of": 36
+  },
+  "STONE": {
+   "psx": "GREY06",
+   "votes": 121,
+   "of": 479
+  },
+  "STONE2": {
+   "psx": "STONE02",
+   "votes": 385,
+   "of": 947
+  },
+  "STONE3": {
+   "psx": "STONE02",
+   "votes": 242,
+   "of": 301
+  },
+  "STONE4": {
+   "psx": "ROCK04",
+   "votes": 607,
+   "of": 611
+  },
+  "STONE5": {
+   "psx": "ROCK05",
+   "votes": 18,
+   "of": 19
+  },
+  "STONE6": {
+   "psx": "ROCK06",
+   "votes": 652,
+   "of": 734
+  },
+  "STONE7": {
+   "psx": "ROCK01",
+   "votes": 8,
+   "of": 22
+  },
+  "STONEW5": {
+   "psx": "ROCK06",
+   "votes": 47,
+   "of": 47
+  },
+  "STONGARG": {
+   "psx": "MARBLE04",
+   "votes": 35,
+   "of": 35
+  },
+  "STUCCO1": {
+   "psx": "BROWN05",
+   "votes": 14,
+   "of": 30
+  },
+  "STUCCO2": {
+   "psx": "PLAST01",
+   "votes": 4,
+   "of": 4
+  },
+  "STUCCO3": {
+   "psx": "PLAST02",
+   "votes": 18,
+   "of": 24
+  },
+  "SUPPORT2": {
+   "psx": "SUPPORT1",
+   "votes": 190,
+   "of": 447
+  },
+  "SUPPORT3": {
+   "psx": "SUPPORT2",
+   "votes": 4013,
+   "of": 4649
+  },
+  "SW1BLUE": {
+   "psx": "SW1RUST",
+   "votes": 7,
+   "of": 12
+  },
+  "SW1BRCOM": {
+   "psx": "SW1MET",
+   "votes": 1,
+   "of": 1
+  },
+  "SW1BRIK": {
+   "psx": "SW1MET",
+   "votes": 1,
+   "of": 1
+  },
+  "SW1BRN2": {
+   "psx": "SW1MET",
+   "votes": 4,
+   "of": 6
+  },
+  "SW1BRNGN": {
+   "psx": "SW1RUST",
+   "votes": 5,
+   "of": 13
+  },
+  "SW1BROWN": {
+   "psx": "SW1MET",
+   "votes": 1,
+   "of": 2
+  },
+  "SW1CMT": {
+   "psx": "SW1MET",
+   "votes": 1,
+   "of": 1
+  },
+  "SW1COMM": {
+   "psx": "SW1MET",
+   "votes": 7,
+   "of": 17
+  },
+  "SW1COMP": {
+   "psx": "SW1BRNZ",
+   "votes": 5,
+   "of": 14
+  },
+  "SW1DIRT": {
+   "psx": "SW1RUST",
+   "votes": 6,
+   "of": 10
+  },
+  "SW1EXIT": {
+   "psx": "SW1STEEL",
+   "votes": 16,
+   "of": 17
+  },
+  "SW1GARG": {
+   "psx": "SW1METAL",
+   "votes": 26,
+   "of": 81
+  },
+  "SW1GRAY": {
+   "psx": "SW1RUST",
+   "votes": 3,
+   "of": 5
+  },
+  "SW1GRAY1": {
+   "psx": "SW1RUST",
+   "votes": 3,
+   "of": 4
+  },
+  "SW1GSTON": {
+   "psx": "SW1METAL",
+   "votes": 8,
+   "of": 25
+  },
+  "SW1HOT": {
+   "psx": "SW1RUST",
+   "votes": 4,
+   "of": 7
+  },
+  "SW1LION": {
+   "psx": "SW1METAL",
+   "votes": 50,
+   "of": 85
+  },
+  "SW1MARB": {
+   "psx": "SW1MARB",
+   "votes": 1,
+   "of": 2
+  },
+  "SW1MET2": {
+   "psx": "SW1MET",
+   "votes": 34,
+   "of": 56
+  },
+  "SW1METAL": {
+   "psx": "SW1BRNZ",
+   "votes": 1,
+   "of": 3
+  },
+  "SW1MOD1": {
+   "psx": "SW1RUST",
+   "votes": 1,
+   "of": 2
+  },
+  "SW1PANEL": {
+   "psx": "SW1RUST",
+   "votes": 17,
+   "of": 20
+  },
+  "SW1PIPE": {
+   "psx": "SW1RUST",
+   "votes": 1,
+   "of": 1
+  },
+  "SW1ROCK": {
+   "psx": "SW1RUST",
+   "votes": 3,
+   "of": 5
+  },
+  "SW1SATYR": {
+   "psx": "SW1METAL",
+   "votes": 29,
+   "of": 56
+  },
+  "SW1SKIN": {
+   "psx": "SW1RUST",
+   "votes": 4,
+   "of": 4
+  },
+  "SW1SKULL": {
+   "psx": "SW1MET",
+   "votes": 8,
+   "of": 8
+  },
+  "SW1SLAD": {
+   "psx": "SW1BRNZ",
+   "votes": 3,
+   "of": 8
+  },
+  "SW1STON1": {
+   "psx": "SW1RUST",
+   "votes": 5,
+   "of": 9
+  },
+  "SW1STON2": {
+   "psx": "SW1METAL",
+   "votes": 1,
+   "of": 1
+  },
+  "SW1STON6": {
+   "psx": "SW1RUST",
+   "votes": 3,
+   "of": 4
+  },
+  "SW1STONE": {
+   "psx": "SW1STEEL",
+   "votes": 1,
+   "of": 1
+  },
+  "SW1STRTN": {
+   "psx": "SW1MET",
+   "votes": 1,
+   "of": 2
+  },
+  "SW1TEK": {
+   "psx": "SW1MET",
+   "votes": 7,
+   "of": 7
+  },
+  "SW1VINE": {
+   "psx": "SW1METAL",
+   "votes": 3,
+   "of": 3
+  },
+  "SW1WDMET": {
+   "psx": "SW1MET",
+   "votes": 2,
+   "of": 3
+  },
+  "SW1WOOD": {
+   "psx": "SW1RUST",
+   "votes": 29,
+   "of": 31
+  },
+  "SW1ZIM": {
+   "psx": "SW1RUST",
+   "votes": 3,
+   "of": 5
+  },
+  "SW2BLUE": {
+   "psx": "SW1RUST",
+   "votes": 1,
+   "of": 3
+  },
+  "SW2BRIK": {
+   "psx": "SW1RUST",
+   "votes": 3,
+   "of": 3
+  },
+  "SW2COMM": {
+   "psx": "SW1RUST",
+   "votes": 1,
+   "of": 1
+  },
+  "SW2GARG": {
+   "psx": "SW2METAL",
+   "votes": 4,
+   "of": 10
+  },
+  "SW2LION": {
+   "psx": "SW2METAL",
+   "votes": 10,
+   "of": 24
+  },
+  "SW2MET2": {
+   "psx": "SW2MET",
+   "votes": 2,
+   "of": 4
+  },
+  "SW2PANEL": {
+   "psx": "SW2RUST",
+   "votes": 2,
+   "of": 2
+  },
+  "SW2SATYR": {
+   "psx": "SW1METAL",
+   "votes": 14,
+   "of": 27
+  },
+  "SW2SKIN": {
+   "psx": "SW1METAL",
+   "votes": 1,
+   "of": 2
+  },
+  "SW2SKULL": {
+   "psx": "SW2SKULL",
+   "votes": 1,
+   "of": 1
+  },
+  "SW2STON6": {
+   "psx": "SW1STEEL",
+   "votes": 3,
+   "of": 3
+  },
+  "SW2WDMET": {
+   "psx": "SW2RUST",
+   "votes": 1,
+   "of": 1
+  },
+  "TANROCK2": {
+   "psx": "ROCK06",
+   "votes": 15,
+   "of": 20
+  },
+  "TANROCK3": {
+   "psx": "BRONZE05",
+   "votes": 28,
+   "of": 28
+  },
+  "TANROCK4": {
+   "psx": "PLAST02",
+   "votes": 38,
+   "of": 84
+  },
+  "TANROCK5": {
+   "psx": "ROCK03",
+   "votes": 243,
+   "of": 287
+  },
+  "TANROCK7": {
+   "psx": "ROCK06",
+   "votes": 50,
+   "of": 65
+  },
+  "TANROCK8": {
+   "psx": "SKIN08",
+   "votes": 25,
+   "of": 30
+  },
+  "TEKBRON1": {
+   "psx": "BROWN11",
+   "votes": 28,
+   "of": 65
+  },
+  "TEKBRON2": {
+   "psx": "BRONZE07",
+   "votes": 15,
+   "of": 49
+  },
+  "TEKGREN1": {
+   "psx": "METAL10",
+   "votes": 24,
+   "of": 42
+  },
+  "TEKGREN2": {
+   "psx": "METAL10",
+   "votes": 446,
+   "of": 477
+  },
+  "TEKGREN3": {
+   "psx": "METAL11",
+   "votes": 21,
+   "of": 30
+  },
+  "TEKGREN4": {
+   "psx": "METAL10",
+   "votes": 10,
+   "of": 12
+  },
+  "TEKGREN5": {
+   "psx": "METAL10",
+   "votes": 36,
+   "of": 71
+  },
+  "TEKLITE": {
+   "psx": "COMP18",
+   "votes": 40,
+   "of": 54
+  },
+  "TEKLITE2": {
+   "psx": "64DOOR02",
+   "votes": 17,
+   "of": 26
+  },
+  "TEKWALL1": {
+   "psx": "BRONZE01",
+   "votes": 34,
+   "of": 131
+  },
+  "TEKWALL2": {
+   "psx": "METAL03",
+   "votes": 9,
+   "of": 15
+  },
+  "TEKWALL3": {
+   "psx": "GREY02",
+   "votes": 2,
+   "of": 5
+  },
+  "TEKWALL4": {
+   "psx": "SKIN01",
+   "votes": 44,
+   "of": 157
+  },
+  "TEKWALL5": {
+   "psx": "METAL03",
+   "votes": 27,
+   "of": 50
+  },
+  "TEKWALL6": {
+   "psx": "PIPE05",
+   "votes": 11,
+   "of": 36
+  },
+  "WFALL1": {
+   "psx": "METAL03",
+   "votes": 1,
+   "of": 15
+  },
+  "WOOD1": {
+   "psx": "WOOD07",
+   "votes": 550,
+   "of": 675
+  },
+  "WOOD10": {
+   "psx": "WOOD09",
+   "votes": 33,
+   "of": 43
+  },
+  "WOOD12": {
+   "psx": "WOOD02",
+   "votes": 49,
+   "of": 134
+  },
+  "WOOD3": {
+   "psx": "GREY01",
+   "votes": 30,
+   "of": 91
+  },
+  "WOOD4": {
+   "psx": "WOOD06",
+   "votes": 44,
+   "of": 100
+  },
+  "WOOD5": {
+   "psx": "WOOD07",
+   "votes": 549,
+   "of": 640
+  },
+  "WOOD6": {
+   "psx": "WOOD06",
+   "votes": 44,
+   "of": 77
+  },
+  "WOOD7": {
+   "psx": "WOOD03",
+   "votes": 15,
+   "of": 46
+  },
+  "WOOD8": {
+   "psx": "WOOD06",
+   "votes": 46,
+   "of": 52
+  },
+  "WOOD9": {
+   "psx": "WOOD06",
+   "votes": 312,
+   "of": 375
+  },
+  "WOODGARG": {
+   "psx": "WOOD03",
+   "votes": 88,
+   "of": 103
+  },
+  "WOODMET1": {
+   "psx": "64DOOR07",
+   "votes": 232,
+   "of": 268
+  },
+  "WOODMET2": {
+   "psx": "64DOOR08",
+   "votes": 46,
+   "of": 91
+  },
+  "WOODMET3": {
+   "psx": "64DOOR07",
+   "votes": 10,
+   "of": 13
+  },
+  "WOODMET4": {
+   "psx": "64DOOR07",
+   "votes": 11,
+   "of": 22
+  },
+  "WOODSKUL": {
+   "psx": "HEAD02",
+   "votes": 2,
+   "of": 4
+  },
+  "WOODVERT": {
+   "psx": "WOOD06",
+   "votes": 23,
+   "of": 25
+  },
+  "ZIMMER1": {
+   "psx": "ROCK10",
+   "votes": 125,
+   "of": 153
+  },
+  "ZIMMER2": {
+   "psx": "ROCK10",
+   "votes": 124,
+   "of": 125
+  },
+  "ZIMMER3": {
+   "psx": "ROCK12",
+   "votes": 304,
+   "of": 430
+  },
+  "ZIMMER4": {
+   "psx": "ROCK12",
+   "votes": 15,
+   "of": 15
+  },
+  "ZIMMER5": {
+   "psx": "BROWN12",
+   "votes": 11,
+   "of": 11
+  },
+  "ZIMMER8": {
+   "psx": "BRICK09",
+   "votes": 16,
+   "of": 19
+  },
+  "ZZZFACE6": {
+   "psx": "METAL03",
+   "votes": 7,
+   "of": 7
+  }
+ },
+ "flats": {
+  "BLOOD1": {
+   "psx": "BLOOD1",
+   "votes": 412,
+   "of": 428
+  },
+  "BLOOD2": {
+   "psx": "BLOOD1",
+   "votes": 362,
+   "of": 365
+  },
+  "BLOOD3": {
+   "psx": "LAVA01",
+   "votes": 286,
+   "of": 417
+  },
+  "CEIL1_1": {
+   "psx": "WOODX02",
+   "votes": 320,
+   "of": 649
+  },
+  "CEIL1_2": {
+   "psx": "GRATE",
+   "votes": 321,
+   "of": 368
+  },
+  "CEIL1_3": {
+   "psx": "GRATE",
+   "votes": 72,
+   "of": 104
+  },
+  "CEIL3_1": {
+   "psx": "BRN01",
+   "votes": 705,
+   "of": 1002
+  },
+  "CEIL3_2": {
+   "psx": "BRN04",
+   "votes": 143,
+   "of": 292
+  },
+  "CEIL3_3": {
+   "psx": "BRN02",
+   "votes": 311,
+   "of": 644
+  },
+  "CEIL3_4": {
+   "psx": "LIGHT04",
+   "votes": 546,
+   "of": 635
+  },
+  "CEIL3_5": {
+   "psx": "GRAY03",
+   "votes": 1637,
+   "of": 5106
+  },
+  "CEIL3_6": {
+   "psx": "MARB01",
+   "votes": 48,
+   "of": 105
+  },
+  "CEIL4_1": {
+   "psx": "CARPET01",
+   "votes": 326,
+   "of": 410
+  },
+  "CEIL4_2": {
+   "psx": "GRAY06",
+   "votes": 208,
+   "of": 335
+  },
+  "CEIL4_3": {
+   "psx": "GRAY06",
+   "votes": 155,
+   "of": 362
+  },
+  "CEIL5_1": {
+   "psx": "METX02",
+   "votes": 1829,
+   "of": 3821
+  },
+  "CEIL5_2": {
+   "psx": "ROK02",
+   "votes": 7882,
+   "of": 9413
+  },
+  "COMP01": {
+   "psx": "MET02",
+   "votes": 13,
+   "of": 29
+  },
+  "CONS1_1": {
+   "psx": "STEEL",
+   "votes": 22,
+   "of": 60
+  },
+  "CONS1_5": {
+   "psx": "LIGHT03",
+   "votes": 37,
+   "of": 52
+  },
+  "CONS1_7": {
+   "psx": "LIGHT03",
+   "votes": 37,
+   "of": 94
+  },
+  "CRATOP1": {
+   "psx": "GRAY01",
+   "votes": 205,
+   "of": 259
+  },
+  "CRATOP2": {
+   "psx": "BRN03",
+   "votes": 124,
+   "of": 247
+  },
+  "DEM1_2": {
+   "psx": "MARB01",
+   "votes": 1,
+   "of": 1
+  },
+  "DEM1_4": {
+   "psx": "MARB01",
+   "votes": 1,
+   "of": 1
+  },
+  "DEM1_5": {
+   "psx": "MARB01",
+   "votes": 2447,
+   "of": 2668
+  },
+  "DEM1_6": {
+   "psx": "MARB01",
+   "votes": 948,
+   "of": 1004
+  },
+  "FLAT1": {
+   "psx": "GRAY01",
+   "votes": 1623,
+   "of": 4211
+  },
+  "FLAT10": {
+   "psx": "METX01",
+   "votes": 1126,
+   "of": 3007
+  },
+  "FLAT14": {
+   "psx": "CARPET01",
+   "votes": 612,
+   "of": 1021
+  },
+  "FLAT17": {
+   "psx": "LIGHT03",
+   "votes": 61,
+   "of": 133
+  },
+  "FLAT18": {
+   "psx": "GRAY01",
+   "votes": 609,
+   "of": 1026
+  },
+  "FLAT19": {
+   "psx": "GRAY06",
+   "votes": 345,
+   "of": 496
+  },
+  "FLAT1_1": {
+   "psx": "ROK07",
+   "votes": 741,
+   "of": 1030
+  },
+  "FLAT1_2": {
+   "psx": "ROK07",
+   "votes": 1210,
+   "of": 1443
+  },
+  "FLAT1_3": {
+   "psx": "BRN09",
+   "votes": 24,
+   "of": 48
+  },
+  "FLAT2": {
+   "psx": "LIGHT03",
+   "votes": 99,
+   "of": 121
+  },
+  "FLAT20": {
+   "psx": "GRAY06",
+   "votes": 619,
+   "of": 1385
+  },
+  "FLAT22": {
+   "psx": "GRAY05",
+   "votes": 69,
+   "of": 178
+  },
+  "FLAT23": {
+   "psx": "STEEL",
+   "votes": 647,
+   "of": 1113
+  },
+  "FLAT3": {
+   "psx": "MET02",
+   "votes": 303,
+   "of": 791
+  },
+  "FLAT4": {
+   "psx": "GRAY05",
+   "votes": 119,
+   "of": 265
+  },
+  "FLAT5": {
+   "psx": "BRN02",
+   "votes": 1003,
+   "of": 1221
+  },
+  "FLAT5_1": {
+   "psx": "WOODX02",
+   "votes": 1185,
+   "of": 1494
+  },
+  "FLAT5_2": {
+   "psx": "WOODX01",
+   "votes": 2945,
+   "of": 3489
+  },
+  "FLAT5_3": {
+   "psx": "RED",
+   "votes": 168,
+   "of": 348
+  },
+  "FLAT5_4": {
+   "psx": "GRAY06",
+   "votes": 3778,
+   "of": 4374
+  },
+  "FLAT5_5": {
+   "psx": "BRN08",
+   "votes": 1358,
+   "of": 2547
+  },
+  "FLAT5_6": {
+   "psx": "BRN14",
+   "votes": 14,
+   "of": 23
+  },
+  "FLAT5_7": {
+   "psx": "GRAY04",
+   "votes": 451,
+   "of": 563
+  },
+  "FLAT5_8": {
+   "psx": "GRAY04",
+   "votes": 404,
+   "of": 676
+  },
+  "FLAT8": {
+   "psx": "BRIK05",
+   "votes": 155,
+   "of": 462
+  },
+  "FLAT9": {
+   "psx": "GRAY06",
+   "votes": 20,
+   "of": 64
+  },
+  "FLOOR0_1": {
+   "psx": "BRN05",
+   "votes": 1221,
+   "of": 1329
+  },
+  "FLOOR0_2": {
+   "psx": "BRN05",
+   "votes": 913,
+   "of": 981
+  },
+  "FLOOR0_3": {
+   "psx": "GRAY02",
+   "votes": 1002,
+   "of": 1514
+  },
+  "FLOOR0_5": {
+   "psx": "GRAY02",
+   "votes": 210,
+   "of": 331
+  },
+  "FLOOR0_6": {
+   "psx": "GRAY02",
+   "votes": 118,
+   "of": 264
+  },
+  "FLOOR0_7": {
+   "psx": "MET02",
+   "votes": 290,
+   "of": 918
+  },
+  "FLOOR1_1": {
+   "psx": "MET02",
+   "votes": 29,
+   "of": 86
+  },
+  "FLOOR1_6": {
+   "psx": "BRIK03",
+   "votes": 449,
+   "of": 648
+  },
+  "FLOOR1_7": {
+   "psx": "BLOOD1",
+   "votes": 32,
+   "of": 129
+  },
+  "FLOOR3_3": {
+   "psx": "BRN06",
+   "votes": 374,
+   "of": 1016
+  },
+  "FLOOR4_1": {
+   "psx": "BRN09",
+   "votes": 412,
+   "of": 1145
+  },
+  "FLOOR4_5": {
+   "psx": "BRN05",
+   "votes": 234,
+   "of": 472
+  },
+  "FLOOR4_6": {
+   "psx": "BRN07",
+   "votes": 703,
+   "of": 1190
+  },
+  "FLOOR4_8": {
+   "psx": "MET01",
+   "votes": 918,
+   "of": 1745
+  },
+  "FLOOR5_1": {
+   "psx": "MET01",
+   "votes": 1104,
+   "of": 2881
+  },
+  "FLOOR5_2": {
+   "psx": "BRIK05",
+   "votes": 371,
+   "of": 637
+  },
+  "FLOOR5_3": {
+   "psx": "BRN04",
+   "votes": 803,
+   "of": 1020
+  },
+  "FLOOR5_4": {
+   "psx": "BRIK05",
+   "votes": 3253,
+   "of": 3480
+  },
+  "FLOOR6_1": {
+   "psx": "RED",
+   "votes": 510,
+   "of": 796
+  },
+  "FLOOR6_2": {
+   "psx": "GRAY04",
+   "votes": 192,
+   "of": 631
+  },
+  "FLOOR7_1": {
+   "psx": "BRN10",
+   "votes": 7962,
+   "of": 8735
+  },
+  "FLOOR7_2": {
+   "psx": "MARB01",
+   "votes": 1492,
+   "of": 2295
+  },
+  "FWATER1": {
+   "psx": "WATER01",
+   "votes": 1038,
+   "of": 1042
+  },
+  "FWATER2": {
+   "psx": "WATER01",
+   "votes": 46,
+   "of": 46
+  },
+  "FWATER3": {
+   "psx": "WATER01",
+   "votes": 1,
+   "of": 1
+  },
+  "FWATER4": {
+   "psx": "WATER01",
+   "votes": 339,
+   "of": 442
+  },
+  "F_SKY1": {
+   "psx": "F_SKY04",
+   "votes": 3061,
+   "of": 11325
+  },
+  "GATE1": {
+   "psx": "GATE01",
+   "votes": 186,
+   "of": 440
+  },
+  "GATE2": {
+   "psx": "GATE02",
+   "votes": 204,
+   "of": 408
+  },
+  "GATE3": {
+   "psx": "GATE03",
+   "votes": 582,
+   "of": 684
+  },
+  "GATE4": {
+   "psx": "GATE04",
+   "votes": 228,
+   "of": 343
+  },
+  "GRASS1": {
+   "psx": "GRASS03",
+   "votes": 1469,
+   "of": 1631
+  },
+  "GRASS2": {
+   "psx": "GRASS04",
+   "votes": 847,
+   "of": 872
+  },
+  "GRNLITE1": {
+   "psx": "GRASS04",
+   "votes": 69,
+   "of": 160
+  },
+  "LAVA1": {
+   "psx": "LAVA01",
+   "votes": 310,
+   "of": 340
+  },
+  "LAVA3": {
+   "psx": "LAVA01",
+   "votes": 19,
+   "of": 19
+  },
+  "LAVA4": {
+   "psx": "LAVA01",
+   "votes": 336,
+   "of": 376
+  },
+  "MFLR8_1": {
+   "psx": "GRAY03",
+   "votes": 396,
+   "of": 845
+  },
+  "MFLR8_2": {
+   "psx": "ROK02",
+   "votes": 2485,
+   "of": 2773
+  },
+  "MFLR8_3": {
+   "psx": "GRAY04",
+   "votes": 871,
+   "of": 1130
+  },
+  "MFLR8_4": {
+   "psx": "GRASS01",
+   "votes": 665,
+   "of": 727
+  },
+  "NUKAGE1": {
+   "psx": "SLIME01",
+   "votes": 607,
+   "of": 813
+  },
+  "NUKAGE2": {
+   "psx": "SLIME01",
+   "votes": 11,
+   "of": 15
+  },
+  "NUKAGE3": {
+   "psx": "SLIME01",
+   "votes": 1040,
+   "of": 1624
+  },
+  "RROCK01": {
+   "psx": "ROK04",
+   "votes": 465,
+   "of": 564
+  },
+  "RROCK02": {
+   "psx": "ROK05",
+   "votes": 174,
+   "of": 216
+  },
+  "RROCK03": {
+   "psx": "METX01",
+   "votes": 977,
+   "of": 1069
+  },
+  "RROCK04": {
+   "psx": "GLOW01",
+   "votes": 182,
+   "of": 203
+  },
+  "RROCK05": {
+   "psx": "GLOW01",
+   "votes": 458,
+   "of": 458
+  },
+  "RROCK08": {
+   "psx": "GLOW01",
+   "votes": 56,
+   "of": 56
+  },
+  "RROCK09": {
+   "psx": "BRN11",
+   "votes": 1327,
+   "of": 1693
+  },
+  "RROCK10": {
+   "psx": "BRIK06",
+   "votes": 4457,
+   "of": 4535
+  },
+  "RROCK11": {
+   "psx": "ROK06",
+   "votes": 1864,
+   "of": 1946
+  },
+  "RROCK12": {
+   "psx": "ROK07",
+   "votes": 4034,
+   "of": 4705
+  },
+  "RROCK13": {
+   "psx": "GRAY04",
+   "votes": 29,
+   "of": 42
+  },
+  "RROCK14": {
+   "psx": "BRIK01",
+   "votes": 223,
+   "of": 233
+  },
+  "RROCK15": {
+   "psx": "BRN12",
+   "votes": 315,
+   "of": 414
+  },
+  "RROCK16": {
+   "psx": "BRN13",
+   "votes": 814,
+   "of": 1094
+  },
+  "RROCK17": {
+   "psx": "BRN14",
+   "votes": 696,
+   "of": 836
+  },
+  "RROCK18": {
+   "psx": "BRN14",
+   "votes": 218,
+   "of": 543
+  },
+  "RROCK19": {
+   "psx": "GRASS01",
+   "votes": 537,
+   "of": 538
+  },
+  "RROCK20": {
+   "psx": "GRASS02",
+   "votes": 74,
+   "of": 74
+  },
+  "SFLR6_1": {
+   "psx": "METX02",
+   "votes": 143,
+   "of": 162
+  },
+  "SFLR6_4": {
+   "psx": "GRASS01",
+   "votes": 148,
+   "of": 284
+  },
+  "SFLR7_1": {
+   "psx": "BRN05",
+   "votes": 3,
+   "of": 3
+  },
+  "SFLR7_4": {
+   "psx": "BRN05",
+   "votes": 2,
+   "of": 2
+  },
+  "SLIME01": {
+   "psx": "BLOOD1",
+   "votes": 32,
+   "of": 32
+  },
+  "SLIME04": {
+   "psx": "BSLIME01",
+   "votes": 78,
+   "of": 104
+  },
+  "SLIME05": {
+   "psx": "CSLIME01",
+   "votes": 700,
+   "of": 721
+  },
+  "SLIME06": {
+   "psx": "CSLIME01",
+   "votes": 210,
+   "of": 210
+  },
+  "SLIME07": {
+   "psx": "ROK02",
+   "votes": 93,
+   "of": 112
+  },
+  "SLIME08": {
+   "psx": "CSLIME01",
+   "votes": 103,
+   "of": 186
+  },
+  "SLIME09": {
+   "psx": "GLOW01",
+   "votes": 21,
+   "of": 35
+  },
+  "SLIME12": {
+   "psx": "GLOW01",
+   "votes": 38,
+   "of": 38
+  },
+  "SLIME14": {
+   "psx": "MET02",
+   "votes": 1293,
+   "of": 1551
+  },
+  "SLIME15": {
+   "psx": "MET02",
+   "votes": 2355,
+   "of": 2524
+  },
+  "SLIME16": {
+   "psx": "MET03",
+   "votes": 136,
+   "of": 239
+  },
+  "STEP1": {
+   "psx": "STEP01",
+   "votes": 290,
+   "of": 496
+  },
+  "STEP2": {
+   "psx": "STEP02",
+   "votes": 454,
+   "of": 622
+  },
+  "TLITE6_1": {
+   "psx": "LIGHT01",
+   "votes": 524,
+   "of": 648
+  },
+  "TLITE6_4": {
+   "psx": "LIGHT05",
+   "votes": 114,
+   "of": 234
+  },
+  "TLITE6_5": {
+   "psx": "LIGHT02",
+   "votes": 434,
+   "of": 845
+  },
+  "TLITE6_6": {
+   "psx": "LIGHT02",
+   "votes": 943,
+   "of": 1032
+  }
+ },
+ "wall_families": {
+  "A-ASKIN": "SKIN01",
+  "A-BRBRK": "ROCK08",
+  "A-BROCK": "WALL15",
+  "A-CAMO": "MARBLE05",
+  "A-MOSBRI": "BRICK12",
+  "A-MOULD": "BRICK08",
+  "AASTINKY": "64DOOR07",
+  "ASHWALL": "ROCK15",
+  "BFALL": "BFALL1",
+  "BIGBRIK": "BRICK02",
+  "BIGDOOR": "DOOR03",
+  "BLAKWAL": "WALL21",
+  "BRICK": "BRICK09",
+  "BRICKLIT": "ROCK02",
+  "BRNPOIS": "BRONZE02",
+  "BRNSMAL": "BARS02",
+  "BRONZE": "BRONZE05",
+  "BROVINE": "BRONZE02",
+  "BROWN": "BRONZE01",
+  "BROWNGRN": "BRONZE02",
+  "BROWNHUG": "BROWN12",
+  "BROWNPIP": "PIPE05",
+  "BROWNWEL": "BRONZE02",
+  "BRWINDOW": "BRICK03",
+  "BSTONE": "ROCK09",
+  "CARLLF": "ROCK06",
+  "CARLRT": "ROCK06",
+  "CAVERN": "ROCK06",
+  "CEMENT": "BRONZE01",
+  "CEMPOIS": "METAL01",
+  "COMP": "SUPPORT2",
+  "COMPBLUE": "MARBLE04",
+  "COMPOHSO": "ROCK01",
+  "COMPSPAN": "COMP05",
+  "COMPSTA": "COMP03",
+  "COMPTALL": "COMP01",
+  "COMPTILE": "COMP02",
+  "COMPUTE": "COMP01",
+  "COMPWERD": "METAL01",
+  "CR64HBB": "CRATE02",
+  "CR64HBBP": "CRATE02",
+  "CR64HBG": "CRATE02",
+  "CR64HGB": "CRATE02",
+  "CR64LB": "CRATE02",
+  "CR64LG": "CRATE02",
+  "CR64SLGB": "CRATE02",
+  "CRATE": "CRATE01",
+  "CRATELIT": "CRATE02",
+  "CRATINY": "CRATINY",
+  "CRATWIDE": "CRATE01",
+  "CRBLWDH": "CRATE02",
+  "CRLWDH": "CRATE02",
+  "CRLWDL": "CRATE02",
+  "CRLWDVS": "CRATE02",
+  "DOOR": "DOOR01",
+  "DOORBLU": "LOCKBLU1",
+  "DOORHI": "64DOOR04",
+  "DOORRED": "LOCKRED1",
+  "DOORSTOP": "STEEL07",
+  "DOORTRAK": "DOORTRAK",
+  "DOORYEL": "LOCKYEL1",
+  "EXITDOOR": "EXIT",
+  "EXITSIGN": "EXIT",
+  "EXITSTON": "BRICK02",
+  "FIREBLU": "BRICK01",
+  "FIRELAV": "MARBLE05",
+  "FIRELAVA": "METAL01",
+  "FIREMAG": "FLAME01",
+  "FIREWALL": "REDBR01",
+  "GRAY": "GREY01",
+  "GRAYBIG": "GREY19",
+  "GRAYPOIS": "METAL01",
+  "GRAYTALL": "METAL01",
+  "GRAYVINE": "REDBR01",
+  "GSTFONT": "MARBLE04",
+  "GSTGARG": "MARBLE04",
+  "GSTLION": "MARBLE04",
+  "GSTONE": "MARBLE04",
+  "GSTSATYR": "MARBLE01",
+  "GSTVINE": "MARBLE04",
+  "ICKDOOR": "64DOOR07",
+  "ICKWALL": "STONE02",
+  "LITE": "LITE01",
+  "LITEBLU": "LITE01",
+  "MARBFAC": "MARBLE08",
+  "MARBFACE": "FACE01",
+  "MARBGRAY": "MARBLE03",
+  "MARBLE": "MARBLE05",
+  "MARBLOD": "MARBLE05",
+  "METAL": "METAL03",
+  "METAL-BD": "METAL01",
+  "METAL-RM": "METAL01",
+  "METAL2BD": "METAL03",
+  "MIDBARS": "BARS02",
+  "MIDBRN": "BARS01",
+  "MIDGRATE": "BARS02",
+  "MODWALL": "WALL16",
+  "NUKE": "NUKE24",
+  "NUKEDGE": "ROCK12",
+  "NUKEPOIS": "METAL02",
+  "NUKESLAD": "BROWN01",
+  "PANBLACK": "WALL05",
+  "PANBLUE": "WALL06",
+  "PANBOOK": "BOOKS01",
+  "PANBORD": "WALL15",
+  "PANCASE": "WALL15",
+  "PANEL": "WALL04",
+  "PANRED": "WALL06",
+  "PIPE": "PIPE05",
+  "PIPES": "PIPE04",
+  "PIPEWAL": "PIPE04",
+  "PLANET": "BROWN01",
+  "PLAT": "SUPPORT1",
+  "REDWALL": "REDBR01",
+  "ROCK": "ROCK03",
+  "ROCKRED": "REDROK01",
+  "SFALL": "SFALL1",
+  "SHAWN": "STEEL01",
+  "SILVER": "STEEL02",
+  "SKIN": "WALL15",
+  "SKINBORD": "BRICK02",
+  "SKINCUT": "SKIN01",
+  "SKINEDGE": "BRICK02",
+  "SKINFACE": "SKIN09",
+  "SKINLOW": "SKIN01",
+  "SKINMET": "SKIN01",
+  "SKINSYMB": "SKIN02",
+  "SKINTEK": "METAL03",
+  "SKSNAKE": "SKIN05",
+  "SKSPINE": "REDBR01",
+  "SKULWAL": "MARBLE04",
+  "SKULWALL": "METAL01",
+  "SLADPOIS": "BRONZE03",
+  "SLADRIP": "BRONZE01",
+  "SLADSKUL": "BRONZE04",
+  "SLADWALL": "BRONZE01",
+  "SPACEW": "COMP03",
+  "SPCDOOR": "64DOOR05",
+  "SP_DUDE": "GORE07",
+  "SP_FACE": "SKIN01",
+  "SP_HOT": "REDBR01",
+  "SP_ROCK": "ROCKS",
+  "STARBR": "BROWN10",
+  "STARG": "GREY02",
+  "STARGR": "GREY02",
+  "STARTAN": "GREY02",
+  "STEP": "SUPPORT2",
+  "STEPLAD": "SUPPORT2",
+  "STEPTOP": "METAL01",
+  "STONE": "ROCK06",
+  "STONEW": "ROCK06",
+  "STONGARG": "MARBLE04",
+  "STUCCO": "PLAST02",
+  "SUPPORT": "SUPPORT2",
+  "SW1BLUE": "SW1RUST",
+  "SW1BRCOM": "SW1MET",
+  "SW1BRIK": "SW1MET",
+  "SW1BRN": "SW1MET",
+  "SW1BRNGN": "SW1RUST",
+  "SW1BROWN": "SW1MET",
+  "SW1CMT": "SW1MET",
+  "SW1COMM": "SW1MET",
+  "SW1COMP": "SW1BRNZ",
+  "SW1DIRT": "SW1RUST",
+  "SW1EXIT": "SW1STEEL",
+  "SW1GARG": "SW1METAL",
+  "SW1GRAY": "SW1RUST",
+  "SW1GSTON": "SW1METAL",
+  "SW1HOT": "SW1RUST",
+  "SW1LION": "SW1METAL",
+  "SW1MARB": "SW1MARB",
+  "SW1MET": "SW1MET",
+  "SW1METAL": "SW1BRNZ",
+  "SW1MOD": "SW1RUST",
+  "SW1PANEL": "SW1RUST",
+  "SW1PIPE": "SW1RUST",
+  "SW1ROCK": "SW1RUST",
+  "SW1SATYR": "SW1METAL",
+  "SW1SKIN": "SW1RUST",
+  "SW1SKULL": "SW1MET",
+  "SW1SLAD": "SW1BRNZ",
+  "SW1STON": "SW1RUST",
+  "SW1STONE": "SW1STEEL",
+  "SW1STRTN": "SW1MET",
+  "SW1TEK": "SW1MET",
+  "SW1VINE": "SW1METAL",
+  "SW1WDMET": "SW1MET",
+  "SW1WOOD": "SW1RUST",
+  "SW1ZIM": "SW1RUST",
+  "SW2BLUE": "SW1RUST",
+  "SW2BRIK": "SW1RUST",
+  "SW2COMM": "SW1RUST",
+  "SW2GARG": "SW2METAL",
+  "SW2LION": "SW2METAL",
+  "SW2MET": "SW2MET",
+  "SW2PANEL": "SW2RUST",
+  "SW2SATYR": "SW1METAL",
+  "SW2SKIN": "SW1METAL",
+  "SW2SKULL": "SW2SKULL",
+  "SW2STON": "SW1STEEL",
+  "SW2WDMET": "SW2RUST",
+  "TANROCK": "ROCK03",
+  "TEKBRON": "BROWN11",
+  "TEKGREN": "METAL10",
+  "TEKLITE": "COMP18",
+  "TEKWALL": "METAL03",
+  "WFALL": "METAL03",
+  "WOOD": "WOOD07",
+  "WOODGARG": "WOOD03",
+  "WOODMET": "64DOOR07",
+  "WOODSKUL": "HEAD02",
+  "WOODVERT": "WOOD06",
+  "ZIMMER": "ROCK12",
+  "ZZZFACE": "METAL03"
+ },
+ "flat_families": {
+  "BLOOD": "BLOOD1",
+  "CEIL": "ROK02",
+  "COMP": "MET02",
+  "CONS": "LIGHT03",
+  "CRATOP": "GRAY01",
+  "DEM": "MARB01",
+  "FLAT": "GRAY06",
+  "FLOOR": "BRN10",
+  "FWATER": "WATER01",
+  "F_SKY": "F_SKY04",
+  "GATE": "GATE03",
+  "GRASS": "GRASS03",
+  "GRNLITE": "GRASS04",
+  "LAVA": "LAVA01",
+  "MFLR": "ROK02",
+  "NUKAGE": "SLIME01",
+  "RROCK": "BRIK06",
+  "SFLR": "GRASS01",
+  "SLIME": "MET02",
+  "STEP": "STEP02",
+  "TLITE": "LIGHT02"
+ },
+ "defaults": {
+  "walls": "SUPPORT2",
+  "flats": "ROK02"
+ },
+ "floor_colorid": {
+  "BLOOD3": 56,
+  "CONS1_7": 15,
+  "FLAT1_3": 4,
+  "FLAT22": 48,
+  "FLAT5_3": 135,
+  "FLOOR1_6": 48,
+  "FLOOR1_7": 78,
+  "FLOOR4_5": 231,
+  "FLOOR4_6": 35,
+  "FLOOR6_1": 135,
+  "FWATER1": 235,
+  "FWATER2": 230,
+  "GATE1": 135,
+  "GATE2": 135,
+  "GATE3": 135,
+  "GATE4": 135,
+  "LAVA4": 48,
+  "NUKAGE3": 106,
+  "RROCK04": 45,
+  "RROCK05": 6,
+  "RROCK15": 148,
+  "RROCK19": 197,
+  "SFLR6_4": 4,
+  "SLIME04": 4,
+  "SLIME08": 196,
+  "TLITE6_6": 165
+ }
+}
