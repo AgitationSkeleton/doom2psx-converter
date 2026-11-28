@@ -5,6 +5,68 @@
 > They are here only to show what the converter does. The repository's code does not include or need
 > any of this content.
 
+## Isometric views
+
+Whole levels and areas seen from above at a 3/4 angle, three panels per image:
+
+- **Left:** the PC map.
+- **Middle:** the official PlayStation version of the level, from the PSX Doom (USA) disc.
+- **Right:** the PC map converted by `doom2psx`.
+
+All three panels are rendered from the game data with the same camera. The official PSX maps of Doom II
+MAP01 and MAP02 are shifted as a whole; the renderer finds the shift from matching vertices and undoes it,
+so the panels line up.
+
+How they are rendered:
+
+- A small software renderer reads each format directly: the PC map with its textures, flats and PLAYPAL;
+  the PSX `MAPxx.WAD` (LZSS lumps, LEAFS) with the textures, the 15-bit palette and the `LIGHTS` lump of
+  `PSXDOOM.WAD`.
+- Orthographic camera. Ceilings are left out, walls are cut 96 units above the floor of the room they face,
+  and walls that face away from the camera are not drawn, so the rooms can be seen into. Things are not drawn.
+- Light comes from the map's own data, without distance fading: PC sectors are darkened by light level as
+  Doom's colormaps are at mid range; PSX sectors use `light level x LIGHTS[colorid]`, modulating the texture the way the PlayStation GPU
+  does (128 = unchanged), so the PSX's coloured sector lights show. Walls get the same mild directional
+  shade in every panel, and all panels get the same display gamma (0.85).
+
+Differences between the middle and right panels are differences between Williams' hand conversion and
+ours: areas the PSX removed (E2M2 lost half of its lines), re-lit and coloured sectors, and other texture
+choices.
+
+![Doom E1M1 Hangar - the nukage hall](img/iso/doom_e1m1.jpg)
+
+![Doom II MAP01 Entryway - whole level](img/iso/doom2_map01.jpg)
+
+![Doom E1M4 Command Control - the ring room](img/iso/doom_e1m4.jpg)
+
+![Doom E1M7 Computer Station - central halls](img/iso/doom_e1m7.jpg)
+
+![Doom E2M2 Containment Area - whole level (PSX cut half of it)](img/iso/doom_e2m2.jpg)
+
+![Doom E2M4 Deimos Lab - blood pools and the round hall](img/iso/doom_e2m4.jpg)
+
+![Doom E3M5 Unholy Cathedral](img/iso/doom_e3m5.jpg)
+
+![Doom E3M7 Limbo - south-west](img/iso/doom_e3m7.jpg)
+
+![Doom E4M1 Hell Beneath - whole level](img/iso/doom_e4m1.jpg)
+
+![Doom II MAP04 The Focus - whole level](img/iso/doom2_map04.jpg)
+
+![Doom II MAP07 Dead Simple - true isometric](img/iso/doom2_map07.jpg)
+
+![Doom II MAP11 'O' of Destruction! - the ring](img/iso/doom2_map11.jpg)
+
+![Doom II MAP16 Suburbs - town centre](img/iso/doom2_map16.jpg)
+
+![Doom II MAP18 The Courtyard - whole level](img/iso/doom2_map18.jpg)
+
+![Doom II MAP21 Nirvana - whole level](img/iso/doom2_map21.jpg)
+
+![Doom II MAP25 Bloodfalls - whole level](img/iso/doom2_map25.jpg)
+
+## In-engine screenshots (first person)
+
 Each image shows three views from the map's player 1 start, before any input:
 
 - **Left:** the PC map, rendered by Chocolate Doom's vanilla software renderer (320×200).
@@ -31,7 +93,7 @@ and ours. Examples: the sky, re-lit sectors, coloured light, and textures chosen
 | Doom II MAP18 (PSX MAP46) | ![](img/doom2_map18.png) |
 | Doom II MAP21 (PSX MAP48) | ![](img/doom2_map21.png) |
 
-## How the images were made
+### How the images were made
 
 `tools/make_showcase.py` runs the whole pipeline for the levels in `maps.json`:
 

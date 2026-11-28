@@ -18,9 +18,10 @@ by comparing every PSX Doom and PSX Final Doom map with its PC original ([resear
 **No game data is included.** You supply your own PC IWAD/PWADs and your own PSX Doom disc image.
 The texture table in `data/` holds texture *names* only.
 
-![Doom II MAP18: PC, official PSX, converted](showcase/img/doom2_map18.png)
+![Doom E1M1, isometric: PC original, official PSX version, converted](showcase/img/iso/doom_e1m1.jpg)
 
-More comparisons: [showcase/README.md](showcase/README.md).
+More comparisons (isometric renders of 16 levels, and in-engine screenshots):
+[showcase/README.md](showcase/README.md).
 
 ## Quick start
 
@@ -148,7 +149,7 @@ data/texture_map.json       PC -> PSX texture/flat names (names and vote counts 
 research/                   measure.py, report.py, PSX_VS_PC.md, psx_level_names.json
 tools/psxiso.py             ISO9660 reader for PlayStation disc images
 tools/build_texmap.py       builds data/texture_map.json from research/measure.py output
-showcase/                   comparison images and the tools that made them (incl. psyshot.patch)
+showcase/                   comparison images (isometric renders, screenshots) and the screenshot tools (incl. psyshot.patch)
 ```
 
 ## Licence and credits
