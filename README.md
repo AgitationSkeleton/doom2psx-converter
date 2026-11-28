@@ -51,7 +51,7 @@ PsyDoom -datadir mymod -warp 1
 | Geometry | BSP from the PC map | BSP, SEGS, SSECTORS, NODES, **LEAFS**, BLOCKMAP and REJECT rebuilt; vertices in 16.16 fixed point | PSX maps carry a convex polygon per subsector (LEAFS), which the renderer draws from |
 | Compression | none | every lump LZSS-compressed (`--no-compress` for PsyDoom only) | as on the disc |
 | Wall textures and flats | PC names | PSX names from `data/texture_map.json`, then by name family, then a default | the PSX renamed every texture and has fewer |
-| Switches | SW1/SW2 | the PSX switch pair, keeping the on/off state | |
+| Switches | SW1/SW2 | the PSX switch pair, keeping the on/off state; offsets and pegging as on PC | PSX switches are ordinary wall textures (no separate overlay as in Doom 64) |
 | 2-sided middles | drawn see-through | `ML_MIDMASKED` (0x200) set | PSX flag for masked middles |
 | Light | 0-255 | `0.61 × PC + 18` | least-squares fit over 11 691 sectors the PSX kept from the PC |
 | Coloured light | none | liquid and teleporter floors get the colour (`colorid`) PSX maps use on them (water: blue) | |
@@ -121,6 +121,14 @@ levels, coloured sectors). Level names come from PsyDoom's map info.
     mancubi became 3, and hell knights went from 118 to 146. There are 22 cyberdemons in the
     matched PC maps and 4 on PSX.
   - Spectres are demons with blend flags (484 blended things in total).
+- **Wall pegging and switches:** PsyDoom's wall renderer (`r_segs.cpp`) pegs walls as PC Doom does:
+  a middle texture ignores `ML_DONTPEGTOP` (unlike Doom 64, which anchors it to height 0), and a
+  switch is drawn from its wall texture. The converter therefore keeps PC offsets and pegging. On the
+  PSX Doom sides that match a Doom / Doom II side, 88 % of upper-unpegged middles keep the flag and
+  91 % their row offset; 85 % of switch sides keep their row offset (96 % their column offset). The
+  others were re-aligned by hand where the PSX switch art puts its button elsewhere. The converter
+  does not do this, so such a button can sit off-centre (Doom II MAP01's lift switch shows split
+  across the edges of its 64-unit wall).
 - **PSX-only line flags:** masked middle (431 lines), translucent middle (109), fixed-height middle
   (108, Final Doom fences) and block projectiles (45).
 - **Map format:** PSX Doom stores texture names (30-byte sidedefs, 28-byte sectors). PSX Final Doom
